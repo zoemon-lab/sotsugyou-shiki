@@ -1,0 +1,27 @@
+{
+  "name": "ソツギョウシキ｜卒業式の呼名順・座席・式次第",
+  "short_name": "ソツギョウシキ",
+  "description": "名簿：学級・番号・氏名・ふりがな（貼りつけで一括）、読み注意の印とメモ（アクセント・区切り）、欠席・別室。呼名順：学級順×番号順（男女混合・名簿順）、呼名する先生（学級担任）。証書番号：はじめの番号（例 第1234号）から順に自動。座席：体",
+  "id": "/sotsugyou-shiki/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#be123c",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
